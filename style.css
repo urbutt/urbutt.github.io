@@ -1,0 +1,9 @@
+main {
+	display:flex;
+	align-items:center;
+}
+p{
+	margin:0 auto;
+	fontsize=20px;
+	fontweight=bold;
+}
